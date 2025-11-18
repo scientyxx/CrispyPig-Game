@@ -1,0 +1,73 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+UserSettings/
+Logs/
+MemoryCaptures/
+
+# Generated project files
+*.csproj
+*.csproj.user
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+*.svdb
+*.pdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.mdb
+*.class
+*.log
+*.tps
+
+# Unity packages
+*.unitypackage
+
+# IDE & system files
+*.idea/
+.vscode/
+.DS_Store
+
+# Mobile build files
+*.apk
+*.aab
+*.ipa
+*.app
+*.dSYM
+*.dSYM.zip
+*.sym
+*.mobileprovision
+*.provisionprofile
+*.xcworkspace
+*.xcuserstate
+*.hmap
+
+# Backup & temp files
+*.original
+*.reject
+*.orig
+*.backup
+*.meta.bak
+*.swp
+*.lock
+*.tmp
+*.temp
+*.diff
+*.patch
+
+# Databases/logs
+*.db
+*.sql
+*.sqlite
+*.sqlite3
+*.log.*
+*.trace
+*.profile
+*.memsnap

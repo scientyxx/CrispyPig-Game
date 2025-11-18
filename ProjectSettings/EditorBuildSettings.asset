@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/StoryLine.unity
+    guid: a2369d9cb23bbb74897e72dafafcc43e
+  - enabled: 1
+    path: Assets/Covid-Maze-Runner-main/Assets/Scenes/Menu.unity
+    guid: 05297cb4bf094ba48a6357fba2a3468d
+  - enabled: 1
+    path: Assets/Scene/Level3.unity
+    guid: 92ca0bc7103df0c4283c29c2eef54bcc
+  - enabled: 1
+    path: Assets/Covid-Maze-Runner-main/Assets/Scenes/Loose.unity
+    guid: f207ef803fad9f7488953916d96bceda
+  - enabled: 1
+    path: Assets/Covid-Maze-Runner-main/Assets/Scenes/Win.unity
+    guid: e74622556e4c0f645aa76eb220e28c2c
+  m_configObjects: {}
